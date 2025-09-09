@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MEGA CASSINO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login-screen">
+    <h1>MEGA CASSINO</h1>
+    <div class="login-box">
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+    </div>
+  </div>
+
+  <div id="casino-screen" class="hidden">
+    <header>
+      <div class="logo">🎰 MEGA CASSINO</div>
+      <div class="user-info">
+        <span id="balance">£0.02</span>
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="logout()">Logout</button>
+      </div>
+    </header>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Live Casino</a>
+      <a href="#">Slots</a>
+      <a href="#">Sports</a>
+      <a href="#">Cashier</a>
+      <a href="#">Account</a>
+    </nav>
+
+    <main>
+      <section class="banner">
+        <h2>Unlock Top Prizes Every Day!</h2>
+      </section>
+
+      <section class="games">
+        <h3>Live Roulette</h3>
+        <div class="game-grid">
+          <div class="game-card" onclick="playGame('Quantum Roulette')">
+            <img src="images/roulette1.png" alt="Quantum Roulette">
+            <p>Quantum Roulette</p>
+          </div>
+          <div class="game-card" onclick="playGame('Lightning Roulette')">
+            <img src="images/roulette2.png" alt="Lightning Roulette">
+            <p>Lightning Roulette</p>
+          </div>
+          <div class="game-card" onclick="playGame('Speed Roulette')">
+            <img src="images/roulette3.png" alt="Speed Roulette">
+            <p>Speed Roulette</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
